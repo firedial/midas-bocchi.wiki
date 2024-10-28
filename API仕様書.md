@@ -1,3 +1,3 @@
 ## APIの仕様書
 
-用意する API の仕様をまとめていく。
+https://firedial.github.io/midas-bocchi/
