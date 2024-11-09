@@ -1,8 +1,20 @@
 ## DB 設計書
 
+### ER 図
+
+```mermaid
+erDiagram
+  m_balance }|--|| m_kind_element: ""
+  m_balance }|--|| m_purpose_element: ""
+  m_balance }|--|| m_place_element: ""
+  m_kind_element }|--|| m_kind_category: ""
+  m_purpose_element }|--|| m_purpose_category: ""
+  m_place_element }|--|| m_place_category: ""
+```
+
 ### m_balance
 
-|カラム名|型|NUll可|キー|デフォルト|備考|説明|
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
 |----|----|----|----|----|----|----|
 | id                 | bigint(20) unsigned | NO   | PRI | NULL    | auto_increment |主キー|
 | amount             | int(11)             | NO   |     | NULL    |                |金額|
@@ -16,7 +28,7 @@
 
 ### m_kind_element
 
-|カラム名|型|NUll可|キー|デフォルト|備考|説明|
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
 |----|----|----|----|----|----|----|
 | id          | bigint(20) unsigned | NO   | PRI | NULL    | auto_increment |主キー|
 | name        | varchar(20)         | NO   | UNI | NULL    |                |名前(一意)|
@@ -28,7 +40,7 @@
 
 ### m_purpose_element
 
-|カラム名|型|NUll可|キー|デフォルト|備考|説明|
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
 |----|----|----|----|----|----|----|
 | id          | bigint(20) unsigned | NO   | PRI | NULL    | auto_increment |主キー|
 | name        | varchar(20)         | NO   | UNI | NULL    |                |名前(一意)|
@@ -40,7 +52,7 @@
 
 ### m_place_element
 
-|カラム名|型|NUll可|キー|デフォルト|備考|説明|
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
 |----|----|----|----|----|----|----|
 | id          | bigint(20) unsigned | NO   | PRI | NULL    | auto_increment |主キー|
 | name        | varchar(20)         | NO   | UNI | NULL    |                |名前(一意)|
@@ -52,7 +64,7 @@
 
 ### m_kind_category
 
-|カラム名|型|NUll可|キー|デフォルト|備考|説明|
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
 |----|----|----|----|----|----|----|
 | id          | bigint(20) unsigned | NO   | PRI | NULL    | auto_increment |主キー|
 | name        | varchar(20)         | NO   | UNI | NULL    |                |名前(一意)|
@@ -62,7 +74,7 @@
 
 ### m_purpose_category
 
-|カラム名|型|NUll可|キー|デフォルト|備考|説明|
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
 |----|----|----|----|----|----|----|
 | id          | bigint(20) unsigned | NO   | PRI | NULL    | auto_increment |主キー|
 | name        | varchar(20)         | NO   | UNI | NULL    |                |名前(一意)|
@@ -72,7 +84,7 @@
 
 ### m_place_category
 
-|カラム名|型|NUll可|キー|デフォルト|備考|説明|
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
 |----|----|----|----|----|----|----|
 | id          | bigint(20) unsigned | NO   | PRI | NULL    | auto_increment |主キー|
 | name        | varchar(20)         | NO   | UNI | NULL    |                |名前(一意)|
