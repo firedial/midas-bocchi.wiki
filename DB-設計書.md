@@ -98,4 +98,5 @@ erDiagram
 
 |カラム名|型|NULL可|キー|デフォルト|備考|説明|
 |----|----|----|----|----|----|----|
-| value | longtext | YES  |     | NULL    |       |値|
+| id    | tinyint(4) | NO   | PRI | NULL    |       |主キー(基本的に id=1 だけ使う)|
+| value | longtext   | YES  |     | NULL    |       |秘匿情報(JSON形式)|
