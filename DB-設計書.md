@@ -1,4 +1,4 @@
-## DB 設計書
+## 家計簿
 
 ### ER 図
 
@@ -91,3 +91,11 @@ erDiagram
 | description | varchar(20)         | NO   |     | NULL    |                |説明|
 | created_at  | timestamp           | YES  |     | NULL    |                |作成日時|
 | updated_at  | timestamp           | YES  |     | NULL    |                |更新日時|
+
+## 秘匿情報
+
+### s_secret
+
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
+|----|----|----|----|----|----|----|
+| value | longtext | YES  |     | NULL    |       |値|
