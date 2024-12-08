@@ -92,6 +92,17 @@ erDiagram
 | created_at  | timestamp           | YES  |     | NULL    |                |作成日時|
 | updated_at  | timestamp           | YES  |     | NULL    |                |更新日時|
 
+## 補助テーブル
+
+### r_check_place_sum
+
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
+|----|----|----|----|----|----|----|
+| id               | bigint(20) unsigned | NO   | PRI | NULL    | auto_increment |主キー|
+| sum              | int(11)             | NO   |     | NULL    |                |その時の金額|
+| place_element_id | bigint(20) unsigned | NO   | MUL | NULL    |                |場所|
+| date             | date                | NO   |     | NULL    |                |日付|
+
 ## 秘匿情報
 
 ### s_secret
