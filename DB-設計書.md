@@ -92,6 +92,17 @@ erDiagram
 | created_at  | timestamp           | YES  |     | NULL    |                |作成日時|
 | updated_at  | timestamp           | YES  |     | NULL    |                |更新日時|
 
+### m_fixed_balance_input
+
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
+|----|----|----|----|----|----|----|
+| id                 | bigint(20) unsigned | NO   | PRI | NULL    | auto_increment |主キー|
+| amount             | int(11)             | NO   |     | NULL    |                |金額|
+| item               | varchar(50)         | NO   |     | NULL    |                |項目|
+| kind_element_id    | bigint(20) unsigned | NO   | MUL | NULL    |                |種別要素の主キー(m_kind_element.id)|
+| purpose_element_id | bigint(20) unsigned | NO   | MUL | NULL    |                |予算要素の主キー(m_purpose_element.id)|
+| place_element_id   | bigint(20) unsigned | NO   | MUL | NULL    |                |場所要素の主キー(m_place_element.id)|
+
 ## 補助テーブル
 
 ### r_check_place_sum
