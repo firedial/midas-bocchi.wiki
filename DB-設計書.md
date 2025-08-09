@@ -114,11 +114,3 @@ erDiagram
 | place_element_id | bigint(20) unsigned | NO   | MUL | NULL    |                |場所|
 | date             | date                | NO   |     | NULL    |                |日付|
 
-## 秘匿情報
-
-### s_secret
-
-|カラム名|型|NULL可|キー|デフォルト|備考|説明|
-|----|----|----|----|----|----|----|
-| id    | tinyint(4) | NO   | PRI | NULL    |       |主キー(基本的に id=1 だけ使う)|
-| value | longtext   | YES  |     | NULL    |       |秘匿情報(JSON形式)|
