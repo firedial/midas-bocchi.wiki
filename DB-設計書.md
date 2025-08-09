@@ -92,7 +92,7 @@ erDiagram
 | created_at  | timestamp           | YES  |     | NULL    |                |作成日時|
 | updated_at  | timestamp           | YES  |     | NULL    |                |更新日時|
 
-### m_fixed_balance_input
+### m_fixed_balance
 
 |カラム名|型|NULL可|キー|デフォルト|備考|説明|
 |----|----|----|----|----|----|----|
