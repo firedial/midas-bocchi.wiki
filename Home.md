@@ -8,11 +8,11 @@ flowchart LR
 subgraph internet[Internet]
     subgraph lan[LAN]
         subgraph raspberry[Raspberry Pi]
-            konata[Konata\nReverse Proxy]
-            eru[Eru\nAnalyze]
-            haruhi[Haruhi\nApplication]
-            yui[(Yui\nDatabase)]
-            rikka[Rikka\nTask Server]
+            konata[Konata<br>Reverse Proxy]
+            eru[Eru<br>Analyze]
+            haruhi[Haruhi<br>Application]
+            yui[(Yui<br>Database)]
+            rikka[Rikka<br>Task Server]
         end
         user[User]
         nas[NAS]
@@ -22,7 +22,7 @@ end
     user -- https://midas.home.arpa --> konata
     konata -- /eru --> eru
     konata -- / --> haruhi
-    eru -- metabase\nmidas_analyze --> yui
+    eru -- midas_analyze --> yui
     haruhi -- midas_api --> yui
     rikka -- task --> yui
     rikka -- encryption --> nas
