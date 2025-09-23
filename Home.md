@@ -22,7 +22,7 @@ end
     user -- https://midas.home.arpa --> konata
     konata -- /eru --> eru
     konata -- / --> haruhi
-    eru -- midas_analyze --> yui
+    eru -- metabase<br>midas_analyze --> yui
     haruhi -- midas_api --> yui
     rikka -- task --> yui
     rikka -- encryption --> nas
@@ -33,7 +33,7 @@ style lan fill:#C4E4B1
 
 
 * User
-  * 使用するユーザ
+  * システムのユーザ
   * Haruhi と Eru のアカウントを所持
 * Konata
   * リバースプロキシサーバ
@@ -42,11 +42,11 @@ style lan fill:#C4E4B1
   * 分析サーバ
   * Metabase で動いている
   * Eru 用の DB アカウントは二つある
-    * metabase: Metabase の設定を管理するテーブルへアクセス(metabe に対して全権限を持つ)
-    * midas_analyze: midas テーブルへの読み取り専用ユーザ
+    * metabase: Metabase の設定を管理するデータベースへアクセス(metabese に対して全権限を持つ)
+    * midas_analyze: midas データベースの読み取り専用ユーザ
 * Haruhi
   * アプリケーションサーバ
-  * DB アクセスユーザとしては midas_api を持ち全権限を持つ
+  * DB アクセスユーザとしては midas_api を持ち midas データベースへの全権限を持つ
 * Yui
   * DB サーバ
   * midas と metabase の二つのデータベースを持つ
