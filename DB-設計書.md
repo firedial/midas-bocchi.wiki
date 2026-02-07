@@ -103,6 +103,20 @@ erDiagram
 | purpose_element_id | bigint(20) unsigned | NO   | MUL | NULL    |                |予算要素の主キー(m_purpose_element.id)|
 | place_element_id   | bigint(20) unsigned | NO   | MUL | NULL    |                |場所要素の主キー(m_place_element.id)|
 
+### m_kind_purpose_element_relation (作成中)
+
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
+|----|----|----|----|----|----|----|
+| purpose_element_id | bigint(20) unsigned | NO   | | NULL    |                |主キー|
+| kind_element_id | bigint(20) unsigned | NO   | | NULL    |                |主キー|
+
+### m_kind_purpose_category_relation (作成中)
+
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
+|----|----|----|----|----|----|----|
+| purpose_category_id | bigint(20) unsigned | NO   | | NULL    |                |主キー|
+| kind_element_id | bigint(20) unsigned | NO   | | NULL    |                |主キー|
+
 ## 補助テーブル
 
 ### r_check_place_sum
