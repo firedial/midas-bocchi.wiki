@@ -20,8 +20,8 @@ subgraph internet[Internet]
     cloud[Cloud]
 end
     user -- https://midas.home.arpa --> konata
-    konata -- /eru --> eru
-    konata -- / --> haruhi
+    konata -- eru.midas.home.arpa --> eru
+    konata -- app.midas.home.arpa --> haruhi
     eru -- metabase<br>midas_analyze --> yui
     haruhi -- midas_api --> yui
     rikka -- task --> yui
@@ -37,7 +37,8 @@ style lan fill:#C4E4B1
   * Haruhi と Eru のアカウントを所持
 * Konata
   * リバースプロキシサーバ
-  * /eru に対しては Eru へ、 / に対しては Haruhi にプロキシされる
+  * 静的なファイルを保持
+  * eru.midas.home.arpa に対しては Eru へ、 app.midas.home.arpa に対しては Haruhi にプロキシされる
 * Eru
   * 分析サーバ
   * Metabase で動いている
