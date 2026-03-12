@@ -19,7 +19,7 @@ subgraph internet[Internet]
     end
     cloud[Cloud]
 end
-    user -- https://midas.home.arpa --> konata
+    user -- https://(app|eru).midas.home.arpa --> konata
     konata -- eru.midas.home.arpa --> eru
     konata -- app.midas.home.arpa --> haruhi
     eru -- metabase<br>midas_analyze --> yui
