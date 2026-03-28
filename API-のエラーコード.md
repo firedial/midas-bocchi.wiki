@@ -73,6 +73,7 @@ E + カテゴリ番号 + 連番（3桁）
 | E901 | UNEXPECTED_ATTRIBUTE_NAME | 想定外の attribute_name が渡された | 500 |
 | E902 | UNEXPECTED_AMOUNT | 想定外の amount 値 | 500 |
 | E903 | UNEXPECTED_DIFFERENCE_ID_MOVE | 移動処理で想定外の ID 差異 | 500 |
+| E904 | UNEXPECTED_NULL_READ | 処理中に null の読み込み発生 | 500 |
 | E999 | UNEXPECTED | その他の想定外エラー | 500 |
  
 ## レスポンス形式
