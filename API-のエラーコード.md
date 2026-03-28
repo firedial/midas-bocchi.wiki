@@ -27,7 +27,7 @@ E + カテゴリ番号 + 連番（3桁）
 | E101 | INVALID_TYPE | 型が不正（例: 文字列を期待するフィールドに数値） | 400 |
 | E102 | INVALID_RANGE | 値が範囲外（例: amount が 0 以下） | 400 |
 | E103 | INVALID_FORMAT | フォーマット不正（例: 日付が YYYY-MM-DD でない） | 400 |
-| E104 | INVALID_EMPTY | パラメータが null 不可なのに null | 400 |
+| E104 | INVALID_NULL | パラメータが null 不可なのに null | 400 |
 | E105 | INVALID_LENGTH | 文字列長が不正 | 400 |
 | E106 | INVALID_VALUE | 値が不正 | 400 |
 | E107 | MOVE_SAME_ID | 移動元と移動先が同じ | 400 |
@@ -37,7 +37,7 @@ E + カテゴリ番号 + 連番（3桁）
 基本的には、以下の優先順位で判定する。
 
 1. MISSING_REQUIRED (パラメータなし)
-2. INVALID_EMPTY (パラメータが null)
+2. INVALID_NULL (パラメータが null)
 3. INVALID_TYPE (型不正)
 4. INVALID_RANGE (数字範囲不正)
 5. INVALID_LENGTH (文字列長さ不正)
