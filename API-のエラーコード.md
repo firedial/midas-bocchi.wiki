@@ -33,7 +33,13 @@ E + カテゴリ番号 + 連番（3桁）
 | E107 | MOVE_SAME_ID | 移動元と移動先が同じ | 400 |
 | E108 | USING_MOVE_ID | 移動先 ID を使っている | 400 |
 | E109 | MISSING_REQUIRED | 必須パラメータが未指定 | 400 |
- 
+
+基本的には、以下の優先順位で判定する。
+
+```
+MISSING_REQUIRED -> INVALID_EMPTY -> INVALID_TYPE -> INVALID_LENGTH -> INVALID_RANGE -> INVALID_FORMAT -> INVALID_VALUE
+```
+
 ### E2xx: 認証・認可
  
 認証・権限に関するエラー。
