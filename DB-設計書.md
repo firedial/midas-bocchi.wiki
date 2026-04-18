@@ -1,5 +1,9 @@
 ## 家計簿
 
+### DDL
+
+ここを参照: https://github.com/firedial/midas-bocchi/blob/main/azusa/initdb.d/101_ddl.sql
+
 ### ER 図
 
 ```mermaid
