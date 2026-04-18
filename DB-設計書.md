@@ -107,6 +107,28 @@ erDiagram
 | purpose_element_id | bigint(20) unsigned | NO   | MUL | NULL    |                |予算要素の主キー(m_purpose_element.id)|
 | place_element_id   | bigint(20) unsigned | NO   | MUL | NULL    |                |場所要素の主キー(m_place_element.id)|
 
+### template
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
+|----|----|----|----|----|----|----|
+| id   | int(11)     | NO | PRI | NULL | auto_increment | 主キー |
+| name | varchar(20) | NO |     | NULL |                | テンプレート名 |
+ 
+### template_detail
+|カラム名|型|NULL可|キー|デフォルト|備考|説明|
+|----|----|----|----|----|----|----|
+| template_id            | int(11)             | NO  | PRI | NULL |                | テンプレートの主キー(template.id) |
+| seq                    | int(11)             | NO  | PRI | NULL |                | 並び順(1始まり) |
+| type                   | tinyint(4)          | NO  |     | NULL | 1:収支, 2:予算移動, 3:場所移動 | 明細種別 |
+| amount                 | int(11)             | NO  |     | NULL |                | デフォルト金額 |
+| item                   | varchar(50)         | NO  |     | NULL |                | 項目 |
+| kind_element_id        | bigint(20) unsigned | NO  | MUL | NULL |                | 種別要素の主キー(m_kind_element.id) |
+| purpose_element_id     | bigint(20) unsigned | YES | MUL | NULL |                | 予算要素の主キー(m_purpose_element.id) |
+| place_element_id       | bigint(20) unsigned | YES | MUL | NULL |                | 場所要素の主キー(m_place_element.id) |
+| move_before_purpose_id | bigint(20) unsigned | YES | MUL | NULL |                | 移動元予算要素の主キー(m_purpose_element.id) |
+| move_after_purpose_id  | bigint(20) unsigned | YES | MUL | NULL |                | 移動先予算要素の主キー(m_purpose_element.id) |
+| move_before_place_id   | bigint(20) unsigned | YES | MUL | NULL |                | 移動元場所要素の主キー(m_place_element.id) |
+| move_after_place_id    | bigint(20) unsigned | YES | MUL | NULL |                | 移動先場所要素の主キー(m_place_element.id) |
+
 ### m_kind_purpose_element_relation (作成中)
 
 |カラム名|型|NULL可|キー|デフォルト|備考|説明|
